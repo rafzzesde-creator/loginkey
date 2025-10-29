@@ -18,11 +18,11 @@
       ]
     },
     {
-      "username": "client_key_1",
-      "password": "client_pass",
-      "build_id": "f5a6b7c8d9e0f1g2", 
+      "username": "RAPZ",
+      "password": "RAPZ123",
+      "build_id": "3.54.000", 
       "expire_date": "2025-11-20",
-      "authorized_device_ids": ["c4f3d2b1a0e9f8g7"] 
+      "authorized_device_ids": ["5b84631ee3469e90"] 
     }
   ]
 }
